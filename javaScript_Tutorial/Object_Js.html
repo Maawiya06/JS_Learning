@@ -14,7 +14,38 @@
             age: 30,
             address: "Delhi",
             phone: 4567,
+            lastName: 'Singh',
+            "First Name": 'Padu',
+
+            // function inside object
+            display: function(){
+                console.log("Displaying properties...");
+                console.log(this.name);
+                console.log(this.age);
+                console.log(this.address);
+            }
         };
+        console.log(obj);
+
+        // accessing the properties of object
+        console.log(obj.name);
+        console.log(obj["First Name"]);
+
+        obj.display();
+
+
+        // for in loop
+        for(let key in obj){
+            console.log(key + " " + obj[key]);
+        }
+
+        // dynamic adding property
+        obj["email"] = "abc@gmail.com";
+        console.log(obj);
+
+        delete obj["lastName"];
+        console.log(obj);
+
     </script>
 </body>
 </html>
