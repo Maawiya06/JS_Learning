@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Important operation of String</title>
+</head>
+<body>
+    <h1>This is Important Operations on String</h1>
+    <script>
+        console.log("Hello");
+        // 1. How to check equality of two string
+        // == & ===
+        // with the help of literls
+        let st1 = "JavaScript";
+        let str2 = "JAvaScript";
+        console.log(st1 == str2);
+
+        // with the help of object
+        // value same but diffrent address
+        let str3 = new String("Meme");
+        let str4 = new String("Meme");
+        console.log(str3 == str4);
+
+
+        // 2. Compare Two String
+        let s1 = "B";
+        let s2 = "A";
+
+        let result = s1.localeCompare(s2);
+        // exact matching 0,
+        // s1 < s2 return: -1,
+        // s1 > s2 return: +1
+        console.log(result);
+
+
+        // 3. Replace certain words another words
+        let oldString = "I hate javaScript";
+        console.log(oldString.replace("hate", "love"));
+
+
+        // 4. Accessing character
+        console.log(oldString.charAt(2));
+        // or
+        console.log(oldString[0]);
+
+
+        // 5. converting string to Array using split
+        let as = oldString.split(" ");
+        console.log(as);
+        // if want char
+        let char = oldString.split("");
+        console.log(char);
+    </script>
+</body>
+</html>

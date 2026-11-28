@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array 1st Video</title>
+</head>
+<body>
+    <h1>Array Operations in JS</h1>
+    <script>
+        let arr = [12, 30, 45, 79];
+        console.log(arr);
+        console.log(typeof arr);
+
+        // access element
+        console.log(arr[1]);
+
+        // by using constructor
+        let name = new Array("Ravi", "Dubai", "Fasal");
+        console.log(name);
+        console.log(name[1]);
+
+        // add element in name
+        name.push("Karan");
+        console.log(name);
+
+        // size of array
+        console.log("Size of name is : ", name.length);
+
+        // type is not fixed
+        const myDetails = ["Ravi",
+                          1234567890,
+                          75.60];
+        console.log(myDetails);
+
+
+        // Array element using index
+        console.log(name[1]);
+
+        // loop over an array
+        name.forEach( function(item, index) {
+            // function body
+            console.log(index, "=>", item);
+            
+        });
+
+
+        let num = [12, 30, 45, 60];
+        let sum = 0;
+        num.forEach(function(it, i){
+            sum = sum + it;
+            console.log(sum);
+        });
+
+        // pop function => remove element from last
+        console.log(name);
+        name.pop();
+        console.log(name);
+
+        // remove element from begining
+        let r = name.shift();
+        console.log(r);
+        console.log(name);
+
+        // add element from front
+        let r1 = name.unshift("Karam");
+        console.log(r1);
+        console.log(name);
+
+        // indexOf
+        let pos = name.indexOf("Dubai");
+        console.log(pos);
+
+        // remove element from any position
+        // using splice
+        // splice()
+        console.log(name.splice(1, 2));
+        console.log(name);
+
+
+        // copy an array
+        let copy = name.slice();
+        console.log(copy);
+        console.log(name);
+    </script>
+</body>
+</html>

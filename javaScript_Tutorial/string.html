@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is String</title>
+</head>
+<body>
+    <h1>String in JS</h1>
+    <script>
+        // String in Js
+        console.log("going to make string");
+        let name = "name";
+        console.log(typeof name);
+
+        // object ko create krna h with the name of new keyword
+        let secondname = new String("ameer");
+        console.log(secondname);
+        console.log(typeof secondname);
+
+        // multi-line string
+        let name1 = `My 
+                     favorite
+                     crickter is
+                     irfan`
+                     ;
+        console.log(name1);
+
+
+        // interpolation
+        let a = 12;
+        const b = 45;
+        let c = a + b;
+        console.log("sum of " + a + " And " + b + " is " + c);
+
+        // string interpolation
+        console.log(`sum of ${a} and ${b} is ${c}`);
+
+
+
+        // Functions is JS
+        let s = "I Love myself";
+        let len = s.length;
+        console.log(`length ${len}`);
+
+        // 1. concat function
+        let s1 = "And Js";
+        let ans = s.concat(" ", s1);
+        console.log(ans);
+
+        // 2. charAt
+        console.log(s.charAt(3));
+
+        // 3. indexOf
+        console.log(s.indexOf("L"));
+
+        // 4.lastIndexOf
+        console.log(s1.lastIndexOf("s"));
+
+        // 5. toUperCase
+        console.log(s.toUpperCase());
+
+        // 6. toLowerCase
+        console.log(s1.toLowerCase());
+
+        // 7. subString
+        console.log(s.substring(2, 6));
+
+        // 8. startswith
+        console.log(s.startsWith("I"));
+
+        // 9. endswith
+        console.log(s.endsWith("g"));
+        
+        // 10. split 
+        console.log(s.split(" "));
+        
+        // 11. trim
+        let s2 = "            main trim";
+        console.log(s2.trim());
+
+    </script>
+</body>
+</html>

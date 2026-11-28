@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function in Java Script</title>
+</head>
+<body>
+    <h1>Learning Function in JS</h1>
+    <script>
+        console.log("Access Denied");
+        // function
+        function sayHello(){
+            console.log("Hello...");
+            console.log("How are you?");
+            console.log("What are you doing now a day!!!");
+        }
+        // function call
+        sayHello();
+
+        // function 1
+        function do_sum(a, b){
+            let c = a + b;
+            return c;
+        }
+        let s = do_sum(12, 30);
+        console.log("Sum is: ", s);
+
+
+        // Arrow function
+        const toCelsius = (Fahrenheit) => {
+            let result = (5 / 9) * (Fahrenheit - 32);
+            return result;
+        }
+
+        let c = toCelsius(102);
+        console.log(c);
+    </script>
+</body>
+</html>

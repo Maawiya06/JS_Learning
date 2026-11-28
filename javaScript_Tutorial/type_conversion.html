@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type conversion in Js</title>
+</head>
+<body>
+    <h1>This is type conversion work here in JS!!!</h1>
+    <script>
+        let a = 12;
+        console.log(typeof a);
+
+        // type conversion 
+        // 1. String conversion
+        let st = String(a);
+        console.log(typeof st);
+        console.log(st.length);
+
+        console.log(st.toString());
+
+        // 2. Numeric Conversion
+        let b = "1224";
+        let c = Number(b);
+        console.log(c + 5);
+
+        // 3. parse float = parseFloat
+        // 4. parse int = parseInt
+        let pint = parseInt(b);
+        console.log(pint);
+        console.log(typeof pint);
+        
+        let f = "234.567";
+        let pfloat = parseFloat(f);
+        console.log(pfloat);
+        console.log(typeof pfloat);
+
+        // 5. boolean conversion
+        let ex = "false";
+        console.log(typeof ex);
+
+        let exb = Boolean(ex);
+        console.log(exb);
+        console.log(typeof exb);
+
+    </script>
+</body>
+</html>
