@@ -12,6 +12,10 @@
 <body>
     <h1>This is DOM, and about DOM Selector</h1>
     <h2 id="banner">Learning features</h2>
+    
+    <h3 class="myclass">Hey</h3>
+    <h3 class="myclass">Hey</h3>
+    <h3 class="myclass">Hey</h3>
 
     <script>
         console.log("Inside body");
@@ -38,6 +42,24 @@
         console.log(h2);
         h2.style.color="red";
         h2.style.backgroundColor="yellow";
+
+
+        // 2. selecting elements by class name -> getElementsByClassName(className)
+        let cl = document.getElementsByClassName("myclass");
+       // console.log(cl);
+        for(let element of cl){
+            console.log(element);
+            element.style.color="Pink";
+        }
+
+
+        // querySelector- single element
+        // querySelectorAll- list of element
+        let els = document.querySelector(".myclass");
+        console.log(els);
+
+        let elss = document.querySelectorAll(".myclass");
+        console.log(elss);
 
     </script>
 </body>
