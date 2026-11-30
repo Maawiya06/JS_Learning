@@ -11,6 +11,8 @@
 </head>
 <body>
     <h1>This is DOM, and about DOM Selector</h1>
+    <h2 id="banner">Learning features</h2>
+
     <script>
         console.log("Inside body");
 
@@ -25,6 +27,18 @@
 
         let title = document.title;
         console.log(title);
+
+        // select element by Id
+        // getElementById() - return single
+        let h2 = document.getElementById("banner");
+        //console.log(h2);
+
+        // change value inside the h2
+        h2.innerHTML="changed text";
+        console.log(h2);
+        h2.style.color="red";
+        h2.style.backgroundColor="yellow";
+
     </script>
 </body>
 </html>
