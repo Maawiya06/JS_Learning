@@ -6,6 +6,10 @@
     <title>DOM_Styling</title>
 </head>
 <body>
+    <button onclick="changeStyle()">change style</button>
+    <button onclick="getStyle()">get Information</button>
+
+
     <h1 id="main">DOM_Styling learning...</h1>
     <h2 id="sub">Learning At Late night...</h2>
     <h3 id="subsub">Learning for the gaining knowledge purpose</h3>
@@ -24,12 +28,22 @@
         let mainOb = document.getElementById('main');
 
         // applying style on element.
-        mainOb.style.color='blue';
-        mainOb.style.backgroundColor='#e2e2e2';
-        mainOb.style.fontSize='50px';
-        mainOb.style.fontStyle='Italic';
-        mainOb.style.border= '1px solid red';
-        mainOb.style.padding='20px';
+        const changeStyle = () =>{
+            mainOb.style.color='blue';
+            mainOb.style.backgroundColor='#e2e2e2';
+            mainOb.style.fontSize='50px';
+            mainOb.style.fontStyle='Italic';
+            mainOb.style.border= '1px solid red';
+            mainOb.style.padding='20px';
+
+            document.body.style.backgroundColor='black';
+            document.body.style.color='white';
+        };
+
+        const getStyle = () => {
+            console.log(mainOb.style.color);
+            console.log(mainOb.style.fontSize);
+        }
     </script>
 </body>
 </html>
