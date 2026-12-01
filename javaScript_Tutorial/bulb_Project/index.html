@@ -15,11 +15,28 @@
 <body>
     <h1>Here is My Bulb Controller</h1>
 
-    <button>Turn On</button>
-    <button>Turn Off</button>
+    <button onclick="turnOn()">Turn On</button>
+    <button onclick="turnOff()">Turn Off</button>
     
     <div class="bulb-container">
-        <img src="off_bulb.webp" alt="">
+        <img id="img" src="off_bulb.webp" alt="">
     </div>
+
+
+    <script>
+
+        // turn on
+        const turnOn = () =>{
+            let imgObj = document.getElementById('img');
+            imgObj.setAttribute('src', 'on_bulb.avif');
+        }
+
+        // turn off
+        const turnOff = () =>{
+            let imgObj = document.getElementById('img');
+            imgObj.setAttribute('src', 'off_bulb.webp');
+
+        }
+    </script>
 </body>
 </html>
