@@ -10,6 +10,13 @@
             margin: 10px;
             padding: 1px;
         }
+
+        button{
+            padding: 20px;
+            border: 100;
+            border-radius: 2px;
+            border-width: 10px;
+        }
     </style>
 </head>
 <body>
@@ -18,7 +25,7 @@
     <button onclick="turnOn()">Turn On</button>
     <button onclick="turnOff()">Turn Off</button>
 
-    <button id="task" onclick="turnONOff()">ON</button>
+    <button id="task" onclick="turnONOff()" style="color: red;">ON</button>
     
     <div class="bulb-container">
         <img id="img" src="off_bulb.webp" alt="">
