@@ -17,6 +17,8 @@
 
     <button onclick="turnOn()">Turn On</button>
     <button onclick="turnOff()">Turn Off</button>
+
+    <button id="task" onclick="turnONOff()">ON</button>
     
     <div class="bulb-container">
         <img id="img" src="off_bulb.webp" alt="">
@@ -37,6 +39,27 @@
             imgObj.setAttribute('src', 'off_bulb.webp');
 
         }
+
+        // for button
+        let buttonObj = document.getElementById("task");
+        let buttonText = buttonObj.innerHTML;
+        console.log(buttonText);
+
+        const turnONOff = () => {
+            let imgObj = document.getElementById('img');
+            let srcValue = imgObj.getAttribute('src');
+
+            if(srcValue == 'off_bulb.webp'){
+                turnOn();
+                buttonObj.innerHTML="OFF";
+            }
+            else{
+                turnOff();
+                buttonObj.innerHTML="ON";
+            }
+        }
+
+        
     </script>
 </body>
 </html>
