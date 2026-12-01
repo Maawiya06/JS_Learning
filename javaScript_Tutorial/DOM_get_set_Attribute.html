@@ -6,7 +6,7 @@
     <title>Get Set Attribute</title>
 </head>
 <body>
-    <a href="https://www.google.com">Google</a>
+    <a id="url" class="alert-alert-danger" href="https://www.google.com">Google</a>
     
     <button onclick="getAtt()">Get</button>
     <button onclick="setAtt()">Set</button>
@@ -16,6 +16,12 @@
 
         const getAtt = () => {
             // get the attribute
+            let urlobj = document.getElementById("url");
+            let h = urlobj.getAttribute('href');
+            console.log(h);
+            console.log(urlobj.getAttribute("id"));
+            console.log(urlobj.getAttribute('class'));
+
         }
 
         const setAtt = () => {
