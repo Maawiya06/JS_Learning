@@ -11,16 +11,29 @@
         <p id="content">
             <span>Java script is the most popular important for the AIM, and NHI</span>
         </p>
+        <h2>This is last child and have to extract...</h2>
     </div>
 
-    <script>
-        let containerObj = document.getElementById('container');
-        // console.log(containerObj);
+    <button onclick="btnClicked()">Click me</button>
 
-        // return the tagname
-        console.log(containerObj.firstElementChild.nodeName);
-        let firstChild = containerObj.firstElementChild;
-        console.log(firstChild);
+    <script>
+        function btnClicked(){
+            let containerObj = document.getElementById('container');
+            // console.log(containerObj);
+
+            // return the tagname
+            console.log(containerObj.firstElementChild.nodeName);
+            let firstChild = containerObj.firstElementChild;
+            console.log(firstChild);
+
+            // extract last child
+            let lastchild = containerObj.lastElementChild;
+            //console.log(lastchild); 
+            lastchild.style.background = 'red';
+            lastchild.style.color = 'white';
+        }
+
+
     </script>
 </body>
 </html>
