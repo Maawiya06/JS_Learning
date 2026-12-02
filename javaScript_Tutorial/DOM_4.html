@@ -11,6 +11,24 @@
         <p id="hint">This is a simple paragraph.</p>
     </div>
 
-    
+    <button onclick="addNote()">Add Note</button>
+
+    <script>
+
+        // adding note function
+        const addNote = () => {
+           // console.log("adding note");
+
+           let divElement = document.createElement("div");
+           //console.log(divElement);
+
+           let textElement = document.createTextNode("this is a magic!!!");
+           let textElement1 = document.createTextNode("this is very usefull");
+
+           divElement.appendChild(textElement);
+           divElement.appendChild(textElement1);
+           console.log(divElement);
+        }
+    </script>
 </body>
 </html>
