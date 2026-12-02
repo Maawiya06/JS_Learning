@@ -6,11 +6,21 @@
     <title>DOM Navigation</title>
 </head>
 <body>
-    <div id="heading">
+    <div id="container">
         <h1 id="title">we are learning DOM Navigation in JavaScript</h1>
         <p id="content">
             <span>Java script is the most popular important for the AIM, and NHI</span>
         </p>
     </div>
+
+    <script>
+        let containerObj = document.getElementById('container');
+        // console.log(containerObj);
+
+        // return the tagname
+        console.log(containerObj.firstElementChild.nodeName);
+        let firstChild = containerObj.firstElementChild;
+        console.log(firstChild);
+    </script>
 </body>
 </html>
