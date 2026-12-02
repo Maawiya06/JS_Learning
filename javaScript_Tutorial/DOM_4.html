@@ -7,8 +7,10 @@
 </head>
 <body>
     <div id="main">
+        <!-- insertBefore add element here -->
         <h1 id="title">Hello World!</h1>
         <p id="hint">This is a simple paragraph.</p>
+        <!-- divElement add here  -->
     </div>
 
     <button onclick="addNote()">Add Note</button>
@@ -31,6 +33,14 @@
 
            let mainElement = document.getElementById("main");
            mainElement.appendChild(divElement);
+
+
+           // adding element before the 
+           let titleElement = document.getElementById('title');
+           //mainElement.insertBefore(divElement, titleElement);
+
+           titleElement.innerHTML = "<h2>hey there</h2>";
+           
         }
     </script>
 </body>
