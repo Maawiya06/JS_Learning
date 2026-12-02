@@ -31,6 +31,16 @@
             //console.log(lastchild); 
             lastchild.style.background = 'red';
             lastchild.style.color = 'white';
+
+            //-----------------------------------child-----
+            let node = containerObj.children;
+            for(let n of node){
+                console.log(n.nodeName);
+            }
+
+            //-----------parentNode------------
+            let parentNode = containerObj.parentNode;
+            console.log(parentNode.nodeName);
         }
 
 
