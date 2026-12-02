@@ -9,6 +9,7 @@
     <h1>JavaScript Timers</h1>
 
     <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
 
     <script>
         //setTimeout()- excute the code but after the delay.
@@ -19,10 +20,17 @@
             console.log("Hey, i am rockstar...");
         }
 
+        let timer;
+
         function start() {
             //setTimeout(mycode, 1000);
 
-            setInterval(mycode, 1000);
+            timer = setInterval(mycode, 1000);
+            console.log(timer);
+        }
+
+        function stop(){
+            clearInterval(timer);
         }
     </script>
 </body>
