@@ -38,29 +38,34 @@
     </div>
 
     <script>
+        
         const getTime = () =>{
             let date = new Date();
             
-            let h = date.getHours();
-            let amPm = h >= 12 ? "PM" : "AM";
-            h = h % 12;
-            h = h == 0 ? 12 : h;
+            // let h = date.getHours();
+            // let amPm = h >= 12 ? "PM" : "AM";
+            // h = h % 12;
+            // h = h == 0 ? 12 : h;
 
 
-            let m = date.getMinutes();
-            m = m > 9 ? m : "0" + m;
+            // let m = date.getMinutes();
+            // m = m > 9 ? m : "0" + m;
 
 
-            let s = date.getSeconds();
-            s = s > 9 ? s : "0" + s;
+            // let s = date.getSeconds();
+            // s = s > 9 ? s : "0" + s;
 
-            return `${h} : ${m} : ${s} : ${amPm}`;
+            // return `${h} : ${m} : ${s} : ${amPm}`;
+
+            return date.toLocaleTimeString();
+
         };
-
+ 
         setInterval(() => {
             let clockObj = document.querySelector(".clock");
             clockObj.innerHTML = getTime();
         }, 1000);
+
     </script>
 </body>
 </html>
