@@ -4,9 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" 
+            rel="stylesheet" 
+            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" 
+            crossorigin="anonymous">
     <title>Resume Generator</title>
 </head>
 <body>
+    <div class="container">
+        <h1 class="text-center my-2">Resume Generator</h1>
+        <p class="text-center">BY LEARNING PURPOSE</p>
+
+        <div class="row">
+            <div class="col-md-6">
+                <!-- first col -->
+                 <h3>Personal Information</h3>
+
+                 <div class="form-group">
+                    <label for="nameField">Your Name</label>
+                    <input type="text" id="nameField" class="form-control" placeholder="Enter Your Name">
+                 </div>
+
+                 <div class="form-group my-4">
+                    <label for="phoneField">Enter Your Phone Number</label>
+                    <input type="text" id="phoneField" class="form-control" placeholder="Enter Your Number">
+                 </div>
+            </div>
+
+            <div class="col-md-6">
+                <!-- second col -->
+                 <h3>Professional Information</h3>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" i
+            ntegrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" 
+            crossorigin="anonymous"></script>
     <script src="script.js"></script>
 </body>
 </html>
