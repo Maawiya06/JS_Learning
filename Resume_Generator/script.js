@@ -97,4 +97,12 @@ function GenerateCV(){
         str2 = str2 + `<li> ${e2.value} </li>`
     }
     document.getElementById('AqT').innerHTML = str2;
+
+
+    document.getElementById('cv-form').style.display='none';
+    document.getElementById('cv-template').style.display='block';
+}
+
+function PrintCV(){
+    window.print();
 }
