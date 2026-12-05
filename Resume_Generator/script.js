@@ -37,3 +37,7 @@ const AddAQ = () => {
     let EqAddButton = document.getElementById('EqAddButton');
     AQObj.insertBefore(node, EqAddButton);
 }
+
+function GenerateCV(){
+    
+}
