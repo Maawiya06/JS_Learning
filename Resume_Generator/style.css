@@ -1,3 +1,13 @@
 /* body{
     background-color: red;
 } */
+
+#cv-form{
+    display: none;
+}
+
+.myimg{
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 200px;
+}
