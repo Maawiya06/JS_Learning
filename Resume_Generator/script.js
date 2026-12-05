@@ -74,7 +74,12 @@ function GenerateCV(){
     ObjectiveT.innerHTML = objField;
 
     // workexperience
-    let we = document.getElementById('we').value;
-    let WeT = document.getElementById('WeT');
-    WeT.innerHTML = we;
+    let we = document.getElementsByClassName('weField');
+    let str = "";
+    for(let e of we){
+        str = str + `<li> ${e.value} </li>`;
+    }
+    document.getElementById('WeT').innerHTML = str;
+
+    // 
 }
