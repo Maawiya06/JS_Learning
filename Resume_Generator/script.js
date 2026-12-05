@@ -81,5 +81,20 @@ function GenerateCV(){
     }
     document.getElementById('WeT').innerHTML = str;
 
-    // 
+    // Technology and programing
+    let TPField = document.getElementsByClassName("TPField");
+    let str1 = "";
+    for(let e1 of TPField){
+        str1 = str1 + `<li> ${e1.value} </li>`
+    }
+    document.getElementById('TPLT').innerHTML = str1;
+
+
+    // Academic qualification
+    let eqField = document.getElementsByClassName("eqField");
+    let str2 = "";
+    for(let e2 of eqField){
+        str2 = str2 + `<li> ${e2.value} </li>`
+    }
+    document.getElementById('AqT').innerHTML = str2;
 }
