@@ -66,4 +66,15 @@ function GenerateCV(){
     let githubField = document.getElementById('githubField').value;
     let GiT = document.getElementById('GiT');
     GiT.innerHTML = githubField;
+
+
+    // Objective
+    let objField = document.getElementById('objField').value;
+    let ObjectiveT = document.getElementById('ObjectiveT');
+    ObjectiveT.innerHTML = objField;
+
+    // workexperience
+    let we = document.getElementById('we').value;
+    let WeT = document.getElementById('WeT');
+    WeT.innerHTML = we;
 }
