@@ -39,5 +39,31 @@ const AddAQ = () => {
 }
 
 function GenerateCV(){
-    
+    //console.log("generating...");
+    //1.  for NAME
+    let nameField = document.getElementById("nameField").value;
+    let nameT1 = document.getElementById('nameT1');
+    nameT1.innerHTML = nameField;
+    let nameT2 = document.getElementById('nameT2');
+    nameT2.innerHTML = nameField;
+
+    // phone number
+    let phoneField = document.getElementById("phoneField").value;
+    let contactT = document.getElementById('contactT');
+    contactT.innerHTML = phoneField;
+
+    // Address
+    let addressField = document.getElementById('addressField').value;
+    let addressT = document.getElementById('addressT');
+    addressT.innerHTML = addressField;
+
+
+    // links
+    let linkedInField = document.getElementById('linkedInField').value;
+    let LiT = document.getElementById('LiT');
+    LiT.innerHTML = linkedInField;
+
+    let githubField = document.getElementById('githubField').value;
+    let GiT = document.getElementById('GiT');
+    GiT.innerHTML = githubField;
 }

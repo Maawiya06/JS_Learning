@@ -53,7 +53,7 @@
                  <h3>Professional Information</h3>
                  <div class="form-group">
                     <label for="">Objective</label>
-                    <textarea class="form-control" placeholder="Enter Here"></textarea>
+                    <textarea id="objField" class="form-control" placeholder="Enter Here"></textarea>
                  </div>
 
                  <div class="form-group mt-2" id="we">
@@ -100,21 +100,21 @@
 
 
                  <div class="container">
-                    <p>Aman Kumar Tiwari</p>
-                    <p>+912345678909</p>
-                    <p>Address, INDIA</p>
+                    <p id="nameT1">Aman Kumar Tiwari</p>
+                    <p id="contactT">+912345678909</p>
+                    <p id="addressT">Address, INDIA</p>
                     <hr/>
 
-                    <p><a href="#1">https://www.Github.com</a></p>
-                    <p><a href="#2">https://www.leetcode.com</a></p>
-                    <p><a href="#3">https://www.LinkedIn.com</a></p>
+                    <p><a id="GiT" href="#1">https://www.Github.com</a></p>
+                    <!-- <p><a id="LcT" href="#2">https://www.leetcode.com</a></p> -->
+                    <p><a id="LiT" href="#3">https://www.LinkedIn.com</a></p>
 
                  </div>
             </div>
 
             <div class="col-md-8 py-5">
                 <!-- This is second col -->
-                <h1 class="text-center" style="font-weight: 800;">Aman kumar Tiwari</h1>
+                <h1 id="nameT2" class="text-center" style="font-weight: 800;">Aman kumar Tiwari</h1>
 
                 <!-- objective card -->
                  <div class="card mt-4">
@@ -122,7 +122,7 @@
                         <h3>Objective</h3>
                     </div>
                     <div class="card-body">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        <p id="ObjectiveT">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
                             Incidunt nulla eum commodi maiores aliquid tenetur eius impedit 
                             sequi ullam blanditiis libero nam minima explicabo ratione quasi 
                             dolorem inventore, qui esse accusamus amet voluptate! Consequatur 
@@ -138,7 +138,7 @@
                         <h3>Work Experience</h3>
                     </div>
                     <div class="card-body">
-                        <ul>
+                        <ul id="WeT">
                             <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
                                 Voluptatum, mollitia nam debitis aperiam enim id repellendus laborum optio </li>
                             <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
@@ -156,7 +156,7 @@
                                 <h3>Academic Qualification</h3>
                             </div>
                             <div class="card-body">
-                                <ul>
+                                <ul id="AqT">
                                     <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
                                         Voluptatum, mollitia nam debitis aperiam enim id repellendus laborum optio </li>
                                     <li>Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
@@ -168,7 +168,7 @@
                         </div >
 
                         <div class="container mt-4 text-center">
-                            <button class="btn background">Print CV</button>
+                            <button onclick="PrintCV()" class="btn btn-primary">Print CV</button>
                         </div>
 
             </div>
