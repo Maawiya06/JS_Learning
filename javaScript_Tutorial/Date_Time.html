@@ -13,7 +13,14 @@
         // current date & time
         let d = new Date();
         console.log(d);
-
+        console.log(d.toLocaleDateString());
+        console.log(d.toLocaleTimeString());
+        console.log(d.toUTCString());
+        console.log(`Date ${d.getDate()}`);
+        // +1 because Month is started from 0 here
+        console.log(`Month ${d.getMonth() + 1}`);
+        console.log(`Year ${d.getFullYear()}`);
+        console.log(`Day ${d.getDay() + 1}`);
     </script>
 </body>
 </html>
