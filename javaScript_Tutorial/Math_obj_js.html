@@ -21,7 +21,12 @@
 
         // random number
         let ran = Math.random();
-        console.log(ran);
+        let three_digit_random_number = ran * 1000;
+        console.log(three_digit_random_number);
+
+        // discard decimal
+        console.log(Math.trunc(three_digit_random_number));
+
     </script>
 </body>
 </html>
