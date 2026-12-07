@@ -19,6 +19,9 @@ const generate_number_btn_click = () =>{
 
     setTimeout(() => {
         generate_number();
+        
+        document.querySelector('#field').value='';
+
         document.querySelector('#section1').style.display = "none";
         document.querySelector('#section2').style.display = "block";
         document.querySelector('#section3').style.display = "none";
