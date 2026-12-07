@@ -1,7 +1,125 @@
-#section2{
-    display: none;
+/* Center the game on a modern gradient background */
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e1e2f 0%, #2a2a4a 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #212529;
 }
 
-#section3{
-    display: none;
+/* Keep initial hidden states for JS logic */
+#section2 {
+  display: none;
+}
+
+#section3 {
+  display: none;
+}
+
+/* Style all three containers as sleek white cards */
+#section1,
+#section2,
+#section3 {
+  background: #ffffff;
+  max-width: 420px;
+  width: 90%;
+  padding: 2.5rem 2rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  margin-top: 0 !important; /* Overrides Bootstrap mt-5 for true vertical centering */
+  animation: popIn 0.35s ease-out;
+}
+
+/* Clean up inner spacing inside section 2 */
+#section2 .row {
+  margin-top: 0 !important;
+}
+
+/* Style images/GIFs nicely */
+#section2 img,
+#section3 img {
+  max-width: 180px;
+  height: auto;
+  border-radius: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Prompt text styling */
+#section2 p.text-danger {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #e63946 !important;
+  margin-bottom: 1.25rem;
+}
+
+/* Beautify the text input box */
+#field {
+  width: 100%;
+  max-width: 240px;
+  padding: 0.75rem 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+  border: 2px solid #dee2e6;
+  border-radius: 0.75rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+#field:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+}
+
+/* Enhance Buttons */
+#section1 .btn-warning {
+  font-weight: 700;
+  padding: 0.9rem 2rem;
+  border-radius: 50rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#section1 .btn-warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(255, 193, 7, 0.45);
+}
+
+#section2 .btn-primary {
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.65rem 2.25rem;
+  border-radius: 50rem;
+  margin-top: 1.25rem !important;
+  box-shadow: 0 6px 15px rgba(13, 110, 253, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#section2 .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.4);
+}
+
+/* Loading text styling */
+#section3 h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #495057;
+  margin-top: 0.5rem;
+}
+
+/* Smooth entrance animation when sections switch */
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
 }
