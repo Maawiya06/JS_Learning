@@ -13,20 +13,31 @@
 <body>
     
      <!-- section 1-Button -->
-    <div id="section" class="container text-center mt-5">
+    <div id="section1" class="container text-center mt-5">
         <button class="btn btn-warning btn-lg">Generate Number</button>
     </div>
 
     <!-- section 2- Guess Number -->
     <div id="section2" class="container">
         <div class="row mt-5">
-            <div class="col-12">
+            <div class="col-12 text-center">
                 <img src="image_folder/guessImage.gif" alt="">
+                <p class="text-danger">Guess The Number Between 1 to 6 ***</p>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Enter here" class="form-group">
+                </div>
+
+                <button class="btn btn-primary btn-sm mt-4">Check</button>
             </div>
         </div>
     </div>
 
     <!-- section 3-  -->
+     <div class="container text-center" id="section3">
+        <img class="img-fluid" style="width: 250;"  src="image_folder/rolling_dice.gif" alt="">
+        <h2>Generating Number...</h2>
+     </div>
     <script src="game.js"></script>
 </body>
 </html>
