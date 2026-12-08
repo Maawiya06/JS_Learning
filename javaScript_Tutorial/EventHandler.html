@@ -8,12 +8,23 @@
 <body>
     <button onclick="my_fun()">click</button>
 
-    <input type="text"  name="" id="" onfocus="alert('focus')">
+    <input type="text"  name="" id="field" onfocus="change_color()" onkeyup="update_text()">
+
+    <h1 id="heading">This is dummy</h1>
 
     <script>
         
         const my_fun = () =>{
             alert("This code is for my function");
+        }
+
+        const change_color = () =>{
+            document.getElementById('field').style.background='pink';
+        }
+
+        const update_text = () =>{
+            let data = document.getElementById('field').value;
+            document.getElementById('heading').innerHTML=data;
         }
     </script>
 </body>
